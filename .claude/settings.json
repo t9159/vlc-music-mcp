@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "PowerShell(.\\.venv\\Scripts\\python.exe -m pytest *)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe -m pip list *)"
+    ],
+    "ask": [
+      "PowerShell(.\\.venv\\Scripts\\python.exe -m pip install *)",
+      "PowerShell(Remove-Item *)",
+      "Bash(rm *)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)",
+      "PowerShell(git show *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)"
+    ],
+    "deny": [
+      "Edit(/data/**)",
+      "Edit(~/Music/**)",
+      "PowerShell(git add *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git pull *)",
+      "PowerShell(git merge *)",
+      "PowerShell(git rebase *)",
+      "PowerShell(git reset *)",
+      "PowerShell(git restore *)",
+      "PowerShell(git checkout *)",
+      "PowerShell(git branch *)",
+      "PowerShell(git clean *)",
+      "PowerShell(git rm *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git merge *)",
+      "Bash(git rebase *)",
+      "Bash(git reset *)",
+      "Bash(git restore *)",
+      "Bash(git checkout *)",
+      "Bash(git branch *)",
+      "Bash(git clean *)",
+      "Bash(git rm *)"
+    ]
+  }
+}

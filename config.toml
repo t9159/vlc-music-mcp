@@ -1,0 +1,33 @@
+# Settings for THIS computer. Fill in again on every computer.
+# Keep paths inside single quotes, so backslashes work as written.
+
+# Where user data is stored. A relative path starts at this file's folder.
+# On a shared computer, for privacy: '%LOCALAPPDATA%\music-mcp'
+data_dir = 'data'
+
+# Where a daily copy of the listening history is kept (the last 7 days with use).
+# Choose another drive than data_dir. Without this line there are no backups.
+# Not inside AppData: Windows may redirect it to a hidden folder of the Claude app.
+backup_dir = '%USERPROFILE%\music-mcp-history'
+
+# Names that download sites add to the songs' details. They are ignored when
+# they appear as an artist, album or genre. The song files are not changed.
+# After editing this list, run a full scan.
+ignore_names = [
+    'חדשות המוזיקה להורדה',
+    'מייל מיוזיק - להצטרפות',
+    'moozimail.co.il',
+    'newsmusic.blogspot.co.il',
+    'newsmusic.blogspot.com',
+    'חסידי〽️יוזיק',
+]
+
+# A scan of the music folders stops after this many seconds and keeps what it
+# already read. The next scan goes on from there.
+scan_timeout_seconds = 300
+
+# name = music folder. Keep the same name on every computer:
+# the listening history refers to songs by it.
+[libraries]
+main = '%USERPROFILE%\Music'
+# usb = 'E:\Songs'
